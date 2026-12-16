@@ -1,0 +1,76 @@
+/* ===== 1. Base y variables ===== */
+:root {
+  --color-primario: #1e40af;
+  --color-fondo: #f3f4f6;
+  --color-texto: #111827;
+  --color-borde: #d1d5db;
+  --espacio: 1rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+main {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: calc(var(--espacio) * 1.5) var(--espacio);
+}
+
+footer {
+  padding: var(--espacio);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-texto);
+  border-top: 1px solid var(--color-borde);
+}
+
+/* ===== 2. Encabezado y menú ===== */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--espacio);
+  padding: var(--espacio) calc(var(--espacio) * 1.5);
+  background-color: var(--color-primario);
+}
+
+.marca {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  gap: var(--espacio);
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+/* ===== 3. Tarjetas de aulas ===== */
+
+/* ===== 4. Formulario ===== */
+
+/* ===== 5. Responsive ===== */
