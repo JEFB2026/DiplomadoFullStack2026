@@ -1,0 +1,11 @@
+PRUEBAS DEL PROYECTO – RESERVA DE AULAS FESC
+
+El objetivo es verificar el funcionamiento de las páginas de reserva de aulas, comprobando la navegación del menú y los botones de reserva.
+
+Se deben realizar las siguientes pruebas:
+- Verificar que los enlaces del menú funcionen correctamente.
+- Comprobar que el botón «Reservar» dirija al formulario correspondiente.
+- Revisar que las páginas carguen correctamente.
+- Identificar enlaces rotos o errores de navegación.
+
+Se confirmó el éxito en estas sencillas pruebas.
