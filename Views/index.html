@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reservas Fesc</title>
     <link rel="stylesheet" href="css/styles.css">
+    <script src="../js/datos.js" defer></script>
+    <script src="../js/app.js" defer></script>
+    <script src="../js/filtro.js" defer></script>
 </head>
 
 <body>
@@ -23,7 +26,12 @@
         <p>Aulas para reservar</p>
         <section>
             <h2>Listado de Aulas</h2>
-            <div class="aulas">
+            <p>
+                <label for="buscador">Buscar aula</label>
+                <input type="search" id="buscador" name="buscador" placeholder="Buscar por código o estado...">
+            </p>
+            <p id="mensaje-lista" role="status"></p>
+            <div id="lista-aulas" class="aulas">
                 <article class="tarjeta">
                     <h3>A101</h3>
                     <p>Capacidad: 30</p>
