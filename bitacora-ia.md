@@ -1,10 +1,5 @@
 # Bitácora de uso de IA
 
-**Persona:** (tu nombre completo)
-**Equipo:** (nombre del equipo)
-
-Este archivo vive en el repositorio del equipo, en `docs/bitacora-ia.md`. Cada integrante tiene su propia sección y la mantiene al día. Los cambios se suben con commits propios, por ejemplo: `docs: add prompt log entry`.
-
 ## Reglas
 
 1. Escribe la entrada **cuando uses la IA**, no al final del día.
@@ -31,20 +26,6 @@ Copia este bloque, pégalo debajo de tu nombre y llénalo:
 ```
 
 ## Ejemplos
-
-### 2026-12-07 · Claude · Semáforo: Amarillo
-- **Qué pregunté:** «Me sale el error `failed to push some refs` al hacer git push. ¿Qué significa?»
-- **Qué respondió (resumen):** que mi rama local no tiene los últimos cambios del remoto y que debía traerlos con `git pull`.
-- **Qué verifiqué o corregí:** leí el mensaje completo de Git, que decía lo mismo. Ejecuté `git pull`, resolví un conflicto en el README y volví a hacer push.
-- **Qué aprendí:** el push se rechaza cuando el remoto tiene commits que yo no tengo.
-
-### 2026-12-09 · Claude · Semáforo: Verde
-- **Qué pregunté:** «Genera un arreglo JavaScript con 5 aulas de ejemplo: id, nombre y capacidad.»
-- **Qué respondió (resumen):** un arreglo con cinco objetos y datos inventados.
-- **Qué verifiqué o corregí:** cambié los nombres para que coincidan con los de la FESC, revisé que los `id` no se repitan y que la capacidad sea un número.
-- **Qué aprendí:** conviene revisar siempre los tipos de datos antes de usarlos en el formulario.
-
----
 
 ## (Juan Felipe Rojas Escalante)
 
