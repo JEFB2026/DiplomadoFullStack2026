@@ -1,23 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reservas Fesc</title>
+    <title>ReservaFESC — Listado de aulas</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-    <header>Reservas Fesc</header>
+    <header>
+        <p class="marca">ReservaFESC</p>
+        <nav>
+            <a href="index.html">Aulas</a>
+            <a href="reserva.html">Reservar</a>
+            <a href="login.html">Ingresar</a>
+        </nav>
+    </header>
+
     <main>
-        <h1>Inicia sesión</h1>
-        <form action="">
-            <label for="email">Correo</label>
-            <input id=" email" type="text">
-            <label for="passsword">Contraseña</label>
-            <input id="password" type="text">
-        </form>
+        <h1>Aulas disponibles</h1>
+        <p>Consulta los salones disponibles y selecciona uno para reservar.</p>
+
+        <section>
+            <h2>Listado de aulas</h2>
+            <div class="aulas">
+                <article class="tarjeta">
+                    <h3>A101</h3>
+                    <p>Capacidad: 30 personas</p>
+                    <a href="reserva.html" class="boton">Reservar</a>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>A102</h3>
+                    <p>Capacidad: 30 personas</p>
+                    <a href="reserva.html" class="boton">Reservar</a>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>A103</h3>
+                    <p>Capacidad: 30 personas</p>
+                    <a href="reserva.html" class="boton">Reservar</a>
+                </article>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <p>Contacto: reservas@ejemplo.com</p>
+    </footer>
 </body>
 
 </html>
