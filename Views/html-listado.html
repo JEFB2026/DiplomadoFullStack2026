@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -10,11 +10,12 @@
 
 <body>
     <header>
+        <p class="marca">ReservaFESC</p>
         <nav>
-            <a href="">INICIO</a>
-            <a href="">Reservas</a>
-            <a href="/Views/html-listado.html">Aulas</a>
-            <a href="../Views/Landing.html">Cerrar Sesión</a>
+            <a href="html-listado.html">INICIO</a>
+            <a href="reserva.html">Reservas</a>
+            <a href="html-listado.html">Aulas</a>
+            <a href="login.html">Cerrar Sesión</a>
         </nav>
     </header>
     <main>
@@ -22,21 +23,23 @@
         <p>Aulas para reservar</p>
         <section>
             <h2>Listado de Aulas</h2>
-            <article>
-                <h3>A101</h3>
-                <p>Capacidad:30</p>
-                <a href="">Reservar</a>
-            </article>
-            <article>
-                <h3>A102</h3>
-                <p>Capacidad:30</p>
-                <a href="">Reservar</a>
-            </article>
-            <article>
-                <h3>A103</h3>
-                <p>Capacidad:30</p>
-                <a href="">Reservar</a>
-            </article>
+            <div class="aulas">
+                <article class="tarjeta">
+                    <h3>A101</h3>
+                    <p>Capacidad: 30</p>
+                    <a href="reserva.html" class="boton">Reservar</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>A102</h3>
+                    <p>Capacidad: 30</p>
+                    <a href="reserva.html" class="boton">Reservar</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>A103</h3>
+                    <p>Capacidad: 30</p>
+                    <a href="reserva.html" class="boton">Reservar</a>
+                </article>
+            </div>
         </section>
     </main>
 </body>
