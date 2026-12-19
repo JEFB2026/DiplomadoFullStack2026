@@ -2,6 +2,7 @@ const buscador = document.querySelector("#buscador");
 const capacidad = document.querySelector("#capacidad");
 const mensajeLista = document.querySelector("#mensaje-lista");
 const contador = document.querySelector("#contador");
+const soloLibres = document.querySelector("#solo-libres");
 
 function actualizarContador(cantidad) {
   if (cantidad === 1) {
@@ -18,7 +19,8 @@ function filtrar() {
   const filtradas = aulas.filter(function (aula) {
     const coincideCodigo = aula.codigo.toLowerCase().includes(texto);
     const tieneCupo = aula.capacidad >= minimo;
-    return coincideCodigo && tieneCupo;
+    const estaLibre = !soloLibres.checked || aula.libre;
+    return coincideCodigo && tieneCupo && estaLibre;
   });
 
   mostrar(filtradas);
@@ -33,5 +35,6 @@ function filtrar() {
 
 buscador.addEventListener("input", filtrar);
 capacidad.addEventListener("input", filtrar);
+soloLibres.addEventListener("change", filtrar);
 
 actualizarContador(aulas.length);
