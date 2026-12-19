@@ -222,6 +222,10 @@ nav a:focus {
     grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
   }
 }
+/* Texto cortado en celular: el placeholder del buscador no cabe, así que termina en puntos suspensivos. */
+.filtro input {
+  text-overflow: ellipsis;
+}
 /* ===== 6. Buscador de aulas ===== */
 .filtro {
   max-width: 28rem;
