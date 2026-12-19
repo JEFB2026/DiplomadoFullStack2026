@@ -26,10 +26,16 @@
         <p>Aulas para reservar</p>
         <section>
             <h2>Listado de Aulas</h2>
-            <p class="filtro">
-                <label for="buscador">Buscar aula</label>
-                <input type="search" id="buscador" name="buscador" placeholder="Escribe un código, por ejemplo B201">
-            </p>
+             <div class="filtros">
+                <p class="filtro">
+                    <label for="buscador">Buscar aula</label>
+                    <input type="search" id="buscador" name="buscador" placeholder="Escribe un código, por ejemplo B201">
+                </p>
+                <p class="filtro">
+                    <label for="capacidad">Capacidad mínima</label>
+                    <input type="number" id="capacidad" name="capacidad" min="0" placeholder="Por ejemplo 25">
+                </p>
+            </div>
             <p id="mensaje-lista" role="status"></p>
             <div id="lista-aulas" class="aulas">
                 <article class="tarjeta">

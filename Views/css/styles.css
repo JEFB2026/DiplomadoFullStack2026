@@ -260,3 +260,25 @@ nav a:focus {
   outline: 2px solid var(--color-primario);
   outline-offset: 2px;
 }
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio);
+}
+
+.filtros .filtro {
+  flex: 1 1 16rem;
+}
+
+.filtro input[type="number"] {
+  padding-left: 1rem;
+  background-image: none;
+  border-radius: 0.5rem;
+}
+
+#mensaje-lista {
+  margin: var(--espacio) 0 0;
+  font-weight: 600;
+  color: var(--color-primario);
+}
