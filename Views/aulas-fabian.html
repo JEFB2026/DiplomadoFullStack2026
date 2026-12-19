@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar aulas | ReservaFESC</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="../js/datos.js" defer></script>
+  <script src="../js/app.js" defer></script>
+  <script src="../js/filtro-fabian.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="marca">ReservaFESC</p>
+    <nav>
+      <a href="index.html">Aulas</a>
+      <a href="reserva.html">Reservar</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Buscar aulas</h1>
+    <div class="filtros">
+      <p class="filtro">
+        <label for="nombre">Nombre del aula</label>
+        <input type="search" id="nombre" placeholder="Por ejemplo A103">
+      </p>
+      <p class="filtro">
+        <label for="minimo">Capacidad mínima</label>
+        <input type="number" id="minimo" min="0" placeholder="Por ejemplo 25">
+      </p>
+    </div>
+    <p id="aviso" role="status"></p>
+    <div id="lista-aulas" class="aulas"></div>
+  </main>
+</body>
+</html>
