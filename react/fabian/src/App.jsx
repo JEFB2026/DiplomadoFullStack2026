@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { aulas } from "./datos.js";
 import TarjetaAula from "./TarjetaAula.jsx";
+import FormularioReserva from "./FormularioReserva.jsx";
 
 function App() {
   const [texto, setTexto] = useState("");
@@ -29,6 +30,7 @@ function App() {
           <TarjetaAula key={aula.nombre} aula={aula} />
         ))}
       </section>
+      <FormularioReserva />
     </main>
   );
 }
