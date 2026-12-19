@@ -71,7 +71,7 @@ nav a:focus {
 
 /* ===== 3. Tarjetas de aulas ===== */
 .aulas {
-  
+
   display: grid;
   grid-template-columns: 1fr;
   gap: calc(var(--espacio) * 1.5);
@@ -216,7 +216,12 @@ nav a:focus {
 }
 
 /* ===== 5. Responsive ===== */
-
+/* Mobile-first: lo de arriba es para celular (390 px). Desde 768 px se agregan columnas. */
+@media (min-width: 768px) {
+  .aulas {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+}
 /* ===== 6. Buscador de aulas ===== */
 .filtro {
   max-width: 28rem;
