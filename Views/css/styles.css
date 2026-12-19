@@ -71,14 +71,15 @@ nav a:focus {
 
 /* ===== 3. Tarjetas de aulas ===== */
 .aulas {
-  display: flex;
-  flex-wrap: wrap;
+  
+  display: grid;
+  grid-template-columns: 1fr;
   gap: calc(var(--espacio) * 1.5);
   margin-top: var(--espacio);
 }
 
 .tarjeta {
-  flex: 1 1 18rem;
+
   display: flex;
   flex-direction: column;
   justify-content: space-between;
